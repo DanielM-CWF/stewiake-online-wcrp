@@ -16,9 +16,13 @@ In the Stewiacke watershed, 891.94 km of American Eel habitat are currently conn
 In the Stewiacke watershed, 3403 structures potentially disconnect Atlantic Salmon habitat (Figure 1) and 1078 structures potentially disconnect American Eel habitat (Figure 2). Based on previous assessments, 15 of these structures require additional fish-passage assessments, and 4 require in-depth habitat assessments.
 
 ![Figure 1: Map of Atlantic Salmon (Plamu) habitat and A) all structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026; and B) the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca). The accessibility model represents areas of the watershed that Atlantic Salmon could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by Atlantic Salmon for spawning and rearing. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures).](content/images/Figure 1A.png){fig-cap-location="top"}
-![](content/images/Figure 1B.png)
 
+![](content/images/Figure 1B.png)
+ 
+ 
+  
 ![Figure 2: Map of American Eel (Kataq) habitat and A) structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026; and B) the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca). The accessibility model represents areas of the watershed that American Eel could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by American Eel for growth and feeding. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures).](content/images/Figure 2A.png){fig-cap-location="top"}
+
 ![](content/images/Figure 2B.png)
 
 
