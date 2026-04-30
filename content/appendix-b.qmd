@@ -5,7 +5,7 @@
 
 ```{r echo = FALSE}
 #| label: table-6
-#| tbl-cap: "Stewiacke WCRP planning team members. Planning team members contributed to the development of this plan by participating in scoping and planning meetings and reviewing documents and data."
+#| tbl-cap: "Table 6. Stewiacke WCRP planning team members. Planning team members contributed to the development of this plan by participating in scoping and planning meetings and reviewing documents and data."
 #| warning: false
 source("Rscripts/table_formatting.R")
 data <- read.csv("data/table6.csv", check.names=FALSE)

@@ -13,11 +13,9 @@ Model ranks provide only limited information on the relative value of rehabilita
 
 ## Workplan {-}
 
-TABLE 3 BELOW
-
 ```{r workplan, echo = FALSE, results = 'asis'}
 #| label: table-3
-#| tbl-cap: "Implementation plan for 2026 to close knowledge gaps and advance barrier rehabilitation to improve connectivity for Atlantic Salmon and American Eel in the Stewiacke watershed. Steps to incorporate field data, update models, and revise this WCRP are also included."
+#| tbl-cap: "Table 3. Implementation plan for 2026 to close knowledge gaps and advance barrier rehabilitation to improve connectivity for Atlantic Salmon and American Eel in the Stewiacke watershed. Steps to incorporate field data, update models, and revise this WCRP are also included."
 #| warning: false
 #| echo: false
 source("Rscripts/table_formatting.R")

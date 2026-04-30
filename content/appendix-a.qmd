@@ -10,7 +10,7 @@ There were no non-actionable barriers identified through this WCRP as of 2026.
 
 ```{r table4, echo = FALSE, results = 'asis'}
 #| label: table-4
-#| tbl-cap: "Structures in Stewiacke watershed that have been assessed for fish passage for Atlantic Salmon and American Eel as of April 24th, 2026, but either require an additional in-depth fish-passage assessment to confirm the passability status or a habitat assessment to confirm upstream habitat is present."
+#| tbl-cap: "Table 4. Structures in Stewiacke watershed that have been assessed for fish passage for Atlantic Salmon and American Eel as of April 24th, 2026, but either require an additional in-depth fish-passage assessment to confirm the passability status or a habitat assessment to confirm upstream habitat is present."
 #| warning: false
 #| echo: false
 source("Rscripts/table_formatting.R")
@@ -26,7 +26,7 @@ ft
 
 ```{r table5, echo = FALSE, results = 'asis'}
 #| label: table-5
-#| tbl-cap: "Structures in Stewiacke watershed that are excluded from further consideration in subsequent ranking and work planning because the structure is not present, or is confirmed passable (e.g., bridge) or has no habitat upstream for Atlantic Salmon and American Eel."
+#| tbl-cap: "Table 5. Structures in Stewiacke watershed that are excluded from further consideration in subsequent ranking and work planning because the structure is not present, or is confirmed passable (e.g., bridge) or has no habitat upstream for Atlantic Salmon and American Eel."
 #| warning: false
 #| echo: false
 source("Rscripts/table_formatting.R")
