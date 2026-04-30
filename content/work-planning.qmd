@@ -1,4 +1,4 @@
-# Work Planning 
+# Work Planning {-}
 
 ## Structure Ranking Context {-}
 
@@ -20,7 +20,7 @@ TABLE 3 BELOW
 #| tbl-cap: "Implementation plan for 2026 to close knowledge gaps and advance barrier rehabilitation to improve connectivity for Atlantic Salmon and American Eel in the Stewiacke watershed. Steps to incorporate field data, update models, and revise this WCRP are also included."
 #| warning: false
 #| echo: false
-
+source("Rscripts/table_formatting.R")
 library("flextable")
 
 data <- read.csv("data/table3.csv", check.names=FALSE)

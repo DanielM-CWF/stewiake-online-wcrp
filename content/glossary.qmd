@@ -1,4 +1,4 @@
-# Glossary
+# Glossary {-}
 
 ## General Terms {-}
 
@@ -29,6 +29,7 @@ Key habitat that is likely to support important life stages for focal species (i
 Mapped structures that have not been assessed in the field. 
 
 ### Excluded Structures {-}
+Structures that were investigated and removed from consideration or the model because they do not exist, are passable, or that no habitat was found upstream.
 
 ### Data-deficient barriers {-}
 Structures that have had some form of assessment but need further investigation before a decision can be made as to whether they will be listed as a priority.

@@ -3,7 +3,7 @@ project:
   output-dir: _book
 
 book:
-  title: "Title"
+  title: "Stewiacke Watershed Connectivity Restoration Plan (WCRP)"
   author: "Canadian Wildlife Federation"
   date: last-modified
   date-format: "DD-MM-YYYY"
@@ -24,11 +24,6 @@ book:
   sidebar: 
     pinned: true
     logo: images/logo.png
-    tools: 
-      - icon: save
-        menu: 
-          - text: Word DOCX
-            url: _book/Horsefly-River-Watershed-Secwepemcúl’ecw-Connectivity-Remediation-Plan--2021---2040.docx
 
 
 
@@ -41,7 +36,8 @@ format:
   html:
     css: style.css
     theme: cosmo
-    toc-title: "WCRP"
+    toc: false
+    fig-cap-location: top
     crossref:
       fig-title: '**Figure**'
       tbl-title: '**Table**'
