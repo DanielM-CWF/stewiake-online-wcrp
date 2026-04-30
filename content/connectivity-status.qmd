@@ -16,17 +16,11 @@ In the Stewiacke watershed, 3403 structures potentially disconnect Atlantic Salm
 
 ## Maps {-}
 
-![Figure 1.A: Map of Atlantic Salmon (Plamu) habitat and all structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026](images/Figure 1A.png){fig-cap-location="top"}
+![Figure 1: Map of Atlantic Salmon (Plamu) habitat and A) all structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026; and B) the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca). The accessibility model represents areas of the watershed that Atlantic Salmon could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by Atlantic Salmon for spawning and rearing. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures).](content/images/Figure 1A.png){fig-cap-location="top"}
+![](content/images/Figure 1B.png)
 
-![Figure 1.B: Map of Atlantic Salmon (Plamu) habitat and the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca)](images/Figure 1B.png){fig-cap-location="top"}
-
-The accessibility model represents areas of the watershed that Atlantic Salmon could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by Atlantic Salmon for spawning and rearing. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures). 
-
-![Figure 2.A: Map of American Eel (Kataq) habitat and structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026](images/Figure 2A.png){fig-cap-location="top"}
-
-![Figure 2.B: Map of American Eel (Kataq) habitat and the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca)](images/Figure 2B.png){fig-cap-location="top"}
-
-The accessibility model represents areas of the watershed that American Eel could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by American Eel for growth and feeding. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures). 
+![Figure 2: Map of American Eel (Kataq) habitat and A) structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026; and B) the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca). The accessibility model represents areas of the watershed that American Eel could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by American Eel for growth and feeding. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures).](content/images/Figure 2A.png){fig-cap-location="top"}
+![](content/images/Figure 2B.png)
 
 
 ## Habitat Accumulation Curves
