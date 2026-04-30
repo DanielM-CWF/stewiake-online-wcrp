@@ -1,4 +1,37 @@
-![](spawn.jpg)
 
-## Acknowledgements {-}
+## Executive Summary {-}
 
+The purpose of the Stewiacke Watershed Connectivity Restoration Plan (WCRP) is to improve understanding of habitat connectivity for Atlantic Salmon (Plamu) and American Eel (Kataq) in the Stewiacke watershed and inform efforts to close knowledge gaps and plan and prioritize restoration. Local data and knowledge are combined with connectivity modelling to estimate current connectivity status and identify structures that potentially block the most habitat. This informs the prioritization of field assessments to close the most significant knowledge gaps efficiently. Information from field assessments of barrier status and habitat condition are incorporated into the model, improving understanding of which barriers block the most habitat, and informing restoration prioritization. As knowledge gaps are closed and barriers are addressed, this plan will be revised to summarize progress and provide updated estimates of connectivity status and the status and relative importance of remaining structures. 
+
+
+## Current Connectivity Status {-}
+
+In the Stewiacke watershed, 1005.73 km of Atlantic Salmon habitat are currently connected to the ocean and 1414.91 km are disconnected from it. This means that 41.5% of the 2,420.64 km of total habitat is connected. 
+
+In the Stewiacke watershed, 891.94 km of American Eel habitat are currently connected to the ocean and 981.76 km are disconnected from it. This means that 47.6% of the 1,873.7 km of total habitat is connected. 
+
+
+## Structure Count {-}
+
+In the Stewiacke watershed, 3403 structures potentially disconnect Atlantic Salmon habitat (Figure 1) and 1078 structures potentially disconnect American Eel habitat (Figure 2). Based on previous assessments, 15 of these structures require additional fish-passage assessments, and 4 require in-depth habitat assessments.
+
+![Map of Atlantic Salmon (Plamu) habitat and all structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026](images/Figure 1A.png){Figure-1A}
+
+![Map of Atlantic Salmon (Plamu) habitat and the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca)](images/Figure 1B.png){Figure-1B}
+
+The accessibility model represents areas of the watershed that Atlantic Salmon could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by Atlantic Salmon for spawning and rearing. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures). 
+
+![Map of American Eel (Kataq) habitat and structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026](images/Figure 2A.png){Figure-2A}
+
+![Map of American Eel (Kataq) habitat and the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca)](images/Figure 2B.png){Figure-2B}
+
+The accessibility model represents areas of the watershed that American Eel could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by American Eel for growth and feeding. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures). 
+
+![Habitat Accumulation Curve (HAC) showing structures in the Stewiacke watershed as of April 24, 2026. Structures are ranked based on how much (km) weighted habitat for Atlantic Salmon (Plamu) is upstream. The y-axis represents the cumulative amount of potential habitat gain (km), down-weighted by 75% for first-order streams and 25% for second-order streams, and by passability (25%, 50%, or 75%) of partial barriers. Sets of structures are indicated by a grey line below the curve, indicating that gains from addressing the downstream structure alone would be less than the combined gains from addressing all structures in the set. Habitat upstream of unassessed structures is considered disconnected until field assessments are completed. Structures that were excluded as passable are not shown. ](images/Figure 3.png){Figure-3}
+
+![Habitat Accumulation Curve (HAC) showing structures in the Stewiacke watershed as of April 24, 2026. Structures are ranked based on how much (km) weighted habitat for American Eel (Kataq) is upstream. The y-axis represents the cumulative amount of potential habitat gain (km), down-weighted by 75% for first-order streams and 25% for second-order streams, and by passability (25%, 50%, or 75%) of partial barriers. Sets of structures are indicated by a grey line below the curve, indicating that gains from addressing the downstream structure alone would be less than the combined gains from addressing all structures in the set. Habitat upstream of unassessed structures is considered disconnected until field assessments are completed. Structures that were excluded as passable are not shown.](images/Figure 4.png){Figure-4}
+
+
+## Progress Summary {-}
+
+This WCRP was initiated in 2025. Since then, salmon and eel accessibility and habitat models were developed, satellite imagery review was conducted, and 92 fish passage assessments completed between 2014-2024 by the Confederacy of Mainland Mi’kmaq (CMM) were incorporated into the initial connectivity model. 

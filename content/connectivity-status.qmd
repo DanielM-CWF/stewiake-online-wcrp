@@ -1,65 +1,67 @@
-```{python echo=FALSE}
-import warnings
-import pandas as pd
-import numpy as np
-import python.api_calls as api
-import python.connectivity_assess as conn_table
-
-warnings.filterwarnings('ignore')
 
 
-```
+# Connectivity Status Results {-}
 
-```{r echo=FALSE}
-#| echo: false
-#| include: true
-#| warning: false
+## Current Connectivity Status {-}
 
-library(reticulate)
+In the Stewiacke watershed, 1005.73 km of Atlantic Salmon habitat are currently connected to the ocean and 1414.91 km are disconnected from it. This means that 41.5% of the 2,420.64 km of total habitat is connected. 
 
-```
-
-# Connectivity Status Assessment and Goals {-}
-
-## Connectivity Status Assessment {-}
-
-(see @tbl-connectivity).
-
-The current connectivity status assessment relies on GIS analyses to map known and modelled barriers to fish passage, identify stream reaches that have potential spawning and rearing habitat, estimate the proportion of habitat that is currently accessible to target species, and prioritize barriers for field assessment that would provide the greatest gains in connectivity. To support a flexible prioritization framework to identify priority barriers in the watershed, two assumptions are made: 1,any modelled (i.e., passability status is unknown) or partial barriers are treated as complete barriers to passage and 2, the habitat modelling is binary, it does not assign any habitat quality values. As such, the current connectivity status will be refined over time as more data on habitat and barriers are collected. For more detail on how the connectivity status assessments were conducted, see Data Download and Methods. 
-
-```{python echo=FALSE}
-#| label: tbl-connectivity
-#| tbl-cap: "SAMPLE TABLE Connectivity status assessment for spawning and rearing habitat."
-#| warning: false
-#| echo: false
-
-df = conn_table.make_assess_table("Andromous Salmon", "Available Spawning Habitat", "% of total habitat", 50, 75, 90, api.connect)
-df
-
-```
+In the Stewiacke watershed, 891.94 km of American Eel habitat are currently connected to the ocean and 981.76 km are disconnected from it. This means that 47.6% of the 1,873.7 km of total habitat is connected. 
 
 
-## Goals {-}
+## Structure Count {-}
+
+In the Stewiacke watershed, 3403 structures potentially disconnect Atlantic Salmon habitat (Figure 1), and 1078 structures potentially disconnect American Eel habitat (Figure 2). Based on previous assessments, 15 of these structures require additional fish-passage assessments, and 4 require in-depth habitat assessments. 
 
 
-```{python echo=FALSE}
-#| label: tbl-goals
-#| tbl-cap: "SAMPLE TABLE Goals to improve spawning and rearing habitat connectivity for target species in the watershed. The goals were established through discussions with the planning team and represent the resulting desired state of connectivity in the watershed. The goals are subject to change as more information and data are collected over the course of the plan timeline (e.g., the current connectivity status is updated based on barrier field assessments)."
+## Maps {-}
+
+![Map of Atlantic Salmon (Plamu) habitat and all structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026](images/Figure 1A.png){Figure-1A}
+
+![Map of Atlantic Salmon (Plamu) habitat and the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca)](images/Figure 1B.png){Figure-1B}
+
+The accessibility model represents areas of the watershed that Atlantic Salmon could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by Atlantic Salmon for spawning and rearing. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures). 
+
+![Map of American Eel (Kataq) habitat and structures that are confirmed or potential barriers to fish passage in the Stewiacke watershed as of April 24, 2026](images/Figure 2A.png){Figure-2A}
+
+![Map of American Eel (Kataq) habitat and the top-20 ranked structures labelled. Structure data were obtained from the Canadian Aquatic Barriers Database (aquaticbarriers.ca)](images/Figure 2B.png){Figure-2B}
+
+The accessibility model represents areas of the watershed that American Eel could access naturally in the absence of anthropogenic barriers. The habitat model represents the subset of accessible waterbodies that may be used by American Eel for growth and feeding. Available local knowledge and data were incorporated and overruled habitat model results. Thick orange lines represent partially disconnected habitat (upstream of a partial barrier), and thick red lines represent habitat considered to be fully disconnected (upstream of barriers or unassessed structures). 
+
+
+## Habitat Accumulation Curves
+
+![Habitat Accumulation Curve (HAC) showing structures in the Stewiacke watershed as of April 24, 2026. Structures are ranked based on how much (km) weighted habitat for Atlantic Salmon (Plamu) is upstream. The y-axis represents the cumulative amount of potential habitat gain (km), down-weighted by 75% for first-order streams and 25% for second-order streams, and by passability (25%, 50%, or 75%) of partial barriers. Sets of structures are indicated by a grey line below the curve, indicating that gains from addressing the downstream structure alone would be less than the combined gains from addressing all structures in the set. Habitat upstream of unassessed structures is considered disconnected until field assessments are completed. Structures that were excluded as passable are not shown. ](images/Figure 3.png){Figure-3}
+
+![Habitat Accumulation Curve (HAC) showing structures in the Stewiacke watershed as of April 24, 2026. Structures are ranked based on how much (km) weighted habitat for American Eel (Kataq) is upstream. The y-axis represents the cumulative amount of potential habitat gain (km), down-weighted by 75% for first-order streams and 25% for second-order streams, and by passability (25%, 50%, or 75%) of partial barriers. Sets of structures are indicated by a grey line below the curve, indicating that gains from addressing the downstream structure alone would be less than the combined gains from addressing all structures in the set. Habitat upstream of unassessed structures is considered disconnected until field assessments are completed. Structures that were excluded as passable are not shown.](images/Figure 4.png){Figure-4}
+
+
+## Habitat Accumulation Summary Table
+
+```{r hac1, echo = FALSE, results = 'asis'}
+#| label: table-1
+#| tbl-cap: "Labelled structures in the Habitat Accumulation Curve (Figure 3), their rank, and weighted upstream habitat for Atlantic Salmon in the Stewiacke watershed. Weighted Habitat Gain per Set represents the amount (km) of weighted habitat upstream of that structure to the next structure and depicts the immediate potential gain in habitat if passage at that structure was restored. Total Weighted Habitat Upstream per Set (km) represents the total amount (km) of weighted habitat upstream of the set, regardless of upstream structures, and depicts the long-term potential gain in habitat if passage at that structure (and all other upstream structures) was restored. Structure rank represents the model ranking of all sets of 1 or more structures."
 #| warning: false
 #| echo: false
-df = pd.DataFrame({"Goal #": [1,2],
-                   "Goal": ["By 2040, the percent (%) of total linear habitat accessible to anadromous salmon will increase from " + str(api.connect)+"% " + " to 96% within the Horsefly River watershed (i.e., reconnect at least "+ str(api.gain) +" km of habitat).",
-                            "By 2024, the total area of overwintering habitat accessible to Anadromous Salmon will increase by 1,500 m2 within the Horsefly River watershed. "]
-                    })
 
-data = df.style.hide().set_properties(**{'text-align': 'left'})
+library("flextable")
 
-data.set_table_styles(
-   [{
-       'selector': 'th',
-       'props': [('background-color', '#008270'),('text-align', 'left')]
-   }])
-
+data <- read.csv("data/table1.csv", check.names=FALSE)
+ft <- flextable(data)
+ft <- format_flextable(ft)
+ft
 ```
 
+```{r hac2, echo = FALSE, results = 'asis'}
+#| label: table-2
+#| tbl-cap: "Labelled structures in the Habitat Accumulation Curve (Figure 4), their rank, and weighted upstream habitat for American Eel in the Stewiacke watershed. Weighted Habitat Gain per Set represents the amount (km) of weighted habitat upstream of that structure to the next structure and depicts the immediate potential gain in habitat if passage at that structure was restored. Total Weighted Habitat Upstream per Set (km) represents the total amount (km) of weighted habitat upstream of the set, regardless of upstream structures, and depicts the long-term potential gain in habitat if passage at that structure (and all other upstream structures) was restored. Structure rank represents the model ranking of all sets of 1 or more structures."
+#| warning: false
+#| echo: false
 
+library("flextable")
+
+data <- read.csv("data/table2.csv", check.names=FALSE)
+ft <- flextable(data)
+ft <- format_flextable(ft)
+ft
+```

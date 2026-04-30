@@ -10,15 +10,15 @@ book:
   chapters:
     - index.qmd
     - content/project-overview.qmd
+    - content/glossary.qmd
+    - content/methods.qmd
     - content/connectivity-status.qmd
-    - content/barrier-prioritization.qmd
     - content/work-planning.qmd
+    - content/progress-reporting.qmd
     - content/references.qmd
-    - content/version-history.qmd
   appendices: 
-    - content/project-partners.qmd
-    - content/supplementary-information.qmd 
-    - content/data-methods.qmd
+    - content/appendix-a.qmd
+    - content/appendix-b.qmd 
   
   
   sidebar: 
