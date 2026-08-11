@@ -1,10 +1,10 @@
 # Appendix A – Status of Structures Assessed in the Field {-}
 
-## Priority Barriers {-}
+## Non-Actionable Barriers {-}
 There were no non-actionable barriers identified through this WCRP as of 2026. 
 
 ## Priority Barriers {-}
-There were no non-actionable barriers identified through this WCRP as of 2026.
+There were no priority barriers identified through this WCRP as of 2026.
 
 ## Data-deficient Barriers {-}
 
